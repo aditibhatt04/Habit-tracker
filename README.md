@@ -24,8 +24,10 @@ Below are some screenshots of the Habit Tracker app:
    ```
 3. Start the development server:
    ```bash
-    npm start
+   npm start
    ```
-npm run deploy
-```
 
+## Deployment
+To deploy to GitHub Pages, run:
+```bash
+npm run deploy
