@@ -24,11 +24,8 @@ Below are some screenshots of the Habit Tracker app:
    ```
 3. Start the development server:
    ```bash
-
-   npm start
+    npm start
    ```
 npm run deploy
 ```
 
-## License
-This project is licensed under the MIT License.
